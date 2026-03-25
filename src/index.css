@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap');
+
+@theme {
+  --color-legisfy-dark: #050505;
+  --color-legisfy-gray: #121212;
+  --color-legisfy-accent: #FFFFFF;
+  --color-legisfy-cyan: #22D3EE;
+  --color-legisfy-gold: #D4AF37;
+  
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-legisfy-dark text-white font-sans antialiased selection:bg-legisfy-cyan selection:text-black;
+  }
+}
+
+@layer utilities {
+  .bg-mesh {
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(34, 211, 238, 0.05) 0, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(212, 175, 55, 0.03) 0, transparent 50%);
+  }
+  
+  .bg-grid-premium {
+    background-image: linear-gradient(to right, #ffffff05 1px, transparent 1px),
+      linear-gradient(to bottom, #ffffff05 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .bg-diamond-grid {
+    background-image: 
+      linear-gradient(45deg, #ffffff08 25%, transparent 25%),
+      linear-gradient(-45deg, #ffffff08 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #ffffff08 75%),
+      linear-gradient(-45deg, transparent 75%, #ffffff08 75%);
+    background-size: 60px 60px;
+    background-position: 0 0, 0 30px, 30px -30px, -30px 0px;
+  }
+
+  .text-chrome {
+    @apply bg-clip-text text-transparent bg-gradient-to-b from-white via-slate-200 to-slate-500 font-black;
+  }
+
+  .bg-chrome {
+    @apply bg-gradient-to-br from-slate-50 via-slate-300 to-slate-500 border border-white/30 shadow-[0_0_20px_rgba(255,255,255,0.1)];
+  }
+
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  .glass {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10;
+  }
+}
